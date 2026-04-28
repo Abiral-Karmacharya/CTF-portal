@@ -1,0 +1,21 @@
+[
+  {
+    "name": "crack(password)",
+    "description": "Pdf is your goal, but zip file is in the way. Crack the zip file to get the password.",
+    "category": "Bruteforcing",
+    "difficulty": "easy",
+    "hint": "Use john the ripper, if you have time use hashcat.",
+    "flag": "Maniac{Flag_1_Found}"
+  },
+  {
+    "name": "Double faced pdf file",
+    "description": "She is a pdf file but is she?",
+    "category": "Steganography",
+    "difficulty": "medium",
+    "hint": "She was indeed not a pdf file",
+    "flag": "Manic(Polyglot_Pdf_Achieved_Wow}"
+  },
+  {
+    "flag": "maniac{StegHide_AchieveMent_Completed_here}"
+  }
+]
